@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Gabe Acosta, Forward Deployed Engineer, Applied AI. Crash test: one refund approved, two paid without Veynit, one paid with Veynit.">
+<rect width="1200" height="400" rx="14" fill="#f4f6f8"/>
+<text x="56" y="132" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="-1.5" fill="#14202b">Gabe Acosta</text>
+<text x="58" y="184" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" fill="#14202b">Forward Deployed Engineer</text>
+<text x="58" y="222" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" fill="#51616f">Applied AI and agent systems</text>
+<text x="58" y="326" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" fill="#51616f">I put AI agents to work in real businesses,</text>
+<text x="58" y="356" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" fill="#51616f">and control what they are allowed to do.</text>
+<rect x="690" y="48" width="454" height="304" rx="10" fill="#ffffff" stroke="#cbd4dc"/>
+<text x="718" y="90" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#14202b">One refund approved, then a crash</text>
+<line x1="718" y1="112" x2="1116" y2="112" stroke="#cbd4dc"/>
+<text x="718" y="154" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#51616f">Without Veynit</text>
+<rect x="718" y="170" width="120" height="38" rx="5" fill="#b3391f"/><text x="778" y="196" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="19" font-weight="600" fill="#f4f6f8">$84.20</text>
+<rect x="848" y="170" width="120" height="38" rx="5" fill="#b3391f"/><text x="908" y="196" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="19" font-weight="600" fill="#f4f6f8">$84.20</text>
+<text x="1116" y="196" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#b3391f">Paid twice</text>
+<text x="718" y="254" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#51616f">With Veynit</text>
+<rect x="718" y="270" width="120" height="38" rx="5" fill="#0f6b52"/><text x="778" y="296" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="19" font-weight="600" fill="#f4f6f8">$84.20</text>
+<rect x="848.5" y="270.5" width="119" height="37" rx="5" fill="none" stroke="#51616f" stroke-dasharray="5 5"/><text x="908" y="296" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#51616f">blocked</text>
+<text x="1116" y="296" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#0f6b52">Paid once</text>
+<text x="718" y="337" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#51616f">Same result in 3 of 3 runs each way</text>
+</svg>

@@ -1,98 +1,51 @@
-# Gabe Acosta
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Gabe Acosta, Forward Deployed Engineer, Applied AI. In a crash test, one approved refund was paid twice without Veynit and once with it." src="assets/header-light.svg" width="100%">
+</picture>
 
-**Forward Deployed Engineer — Applied AI & Agent Systems**
+**Las Vegas. English and Spanish. Open to Forward Deployed Engineer and Applied AI roles.**
 
-I turn ambiguous operating problems into deployed AI systems, then turn the repeated failure modes and integration patterns into reusable infrastructure.
+[Resume](https://github.com/gabeacosta/ai-portfolio/blob/main/RESUME.md) · [Case studies](https://github.com/gabeacosta/ai-portfolio/blob/main/CASE_STUDIES.md) · [LinkedIn](https://www.linkedin.com/in/gabriel-acosta-a47b7a3a0)
 
-My work spans agent runtimes, MCP/tool execution, voice systems, workflow automation, local inference, verification, runtime reliability, and the business systems around them. The operating pattern is consistent:
+## What I'm building
 
-```text
-customer problem
-  -> discovery
-  -> technical scope
-  -> integration
-  -> production
-  -> evaluation
-  -> hardening
-  -> reusable platform capability
+### [Veynit](https://veynit.com)
+Controls what AI agents can do and proves what they actually did. I ran 12 agent setups through a crash and retry. All 12 repeated the action without Veynit. None did with it. *Private preview.*
+
+### [Ceinit](https://ceinit.io)
+An AI operator that tracks a business and recommends what to do next, but can't authorize its own actions. *Pre-launch.*
+
+## In the field
+
+### Media company: AI prospecting pilot
+Local ad sales, 2026. I worked the territory as an account executive and built the system I used.
+
+- **Problem:** far more local advertisers than the sales team could reach by hand.
+- **Built:** a pipeline from advertising data to screened prospects, call sheets and draft outreach in English and Spanish, plus a dashboard with an approval queue.
+- **Control:** account ownership is checked before anything is drafted. Nothing goes out without my approval.
+- **Tested:** 591 automated tests passing across both codebases. The code is private because it holds client work.
+
+### Real estate lead operations
+Leads contacted went from about 40 to 100+ a week, and first contact with hot leads dropped to under 15 minutes. These are operator-reported figures. [Read the case study](https://github.com/gabeacosta/ai-portfolio/blob/main/DEPLOYMENTS/01-real-estate-lead-operations.md)
+
+## Code you can run
+
+| Project | What it does | Tests |
+|---|---|---|
+| [Wind Tunnel](https://github.com/gabeacosta/ai-portfolio/tree/main/specimens/agent-runtime-wind-tunnel) | Breaks an agent runtime on purpose, then checks the evidence. No API keys needed. | 14 |
+| [LeadFlow](https://github.com/gabeacosta/leadflow-python-automation) | Scores leads and catches a prompt injection that fools the AI model. Has a 57-second demo. | 45 |
+| [governed-mcp-spine](https://github.com/gabeacosta/governed-mcp-spine) | Limits where agents can write and keeps a tamper-evident audit log. | 14 |
+| [clue-runtime](https://github.com/gabeacosta/clue-runtime) | Health checks that tell the truth, built after one said "ok" for six days with its database down. | 12 |
+| [voxmaestro](https://github.com/gabeacosta/voxmaestro) | Controls voice agent conversations with explicit states and human handoff. Alpha. | |
+
+**Start here:**
+
+```bash
+git clone https://github.com/gabeacosta/ai-portfolio.git
+cd ai-portfolio/specimens/agent-runtime-wind-tunnel
+python3 -m wind_tunnel demo
 ```
 
-**The deployments are the story. The repos are the evidence.**
+## Before engineering
 
----
-
-## Start here
-
-| Proof surface | What it demonstrates |
-|---|---|
-| **[ai-portfolio](https://github.com/gabeacosta/ai-portfolio)** | Forward-deployed case studies, field notes, resume, proof map, and maturity boundaries |
-| **[Public Runtime Wind Tunnel](https://github.com/gabeacosta/ai-portfolio/tree/main/specimens/agent-runtime-wind-tunnel)** | Runnable native-vs-governed runtime evaluation with deterministic faults, independent verdicts, evidence bundles, replay, and tamper detection |
-| **[governed-mcp-spine](https://github.com/gabeacosta/governed-mcp-spine)** | Pre-execution capability authorization, write-scope enforcement, and tamper-evident audit evidence |
-| **[clue-runtime](https://github.com/gabeacosta/clue-runtime)** | Runtime reliability patterns extracted from production incidents: dependency-honest readiness and startup drift detection |
-| **[voxmaestro](https://github.com/gabeacosta/voxmaestro)** | Deterministic voice-agent orchestration: YAML state machines, tool bridges, filler gates, and human handoff |
-| **[agentic-crm-os](https://github.com/gabeacosta/agentic-crm-os)** | Multi-tenant lifecycle state and explicit PostgreSQL transition semantics |
-
-For the fastest evaluation path, start with **[ai-portfolio](https://github.com/gabeacosta/ai-portfolio)** and run the public Wind Tunnel specimen.
-
----
-
-## How I work
-
-I am most useful where a requirement is still partly operational and partly technical:
-
-- find the actual workflow constraint before choosing the model or framework;
-- ship the smallest complete vertical slice rather than a disconnected demo;
-- integrate with the customer's existing systems of record;
-- separate model output from authority, external effects, and acceptance;
-- make failure observable and reproducible;
-- convert incidents into regression tests, runtime invariants, or explicit controls;
-- extract platform primitives only after the same problem recurs in the field.
-
-Working doctrine: **logs are telemetry; evidence proves behavior.**
-
----
-
-## Production lessons turned into public proof
-
-- A health endpoint reported `ok` while its database dependency was unavailable for six days → dependency-aware health/readiness in **[clue-runtime](https://github.com/gabeacosta/clue-runtime)**.
-- A hash-chained audit trail silently restarted across rotation → rotation-safe chain continuation and regression coverage in **[governed-mcp-spine](https://github.com/gabeacosta/governed-mcp-spine)**.
-- Runtime/governance claims were difficult to compare when the harness and verifier moved with the system under test → the **[Public Runtime Wind Tunnel](https://github.com/gabeacosta/ai-portfolio/tree/main/specimens/agent-runtime-wind-tunnel)**.
-
----
-
-## Supporting components
-
-These are useful proof/supporting surfaces, but they are not the headline story:
-
-- **[agentreceipts](https://github.com/gabeacosta/agentreceipts)** — local signed observation records; useful as evidence inputs, not authorization or proof of correctness.
-- **[mcp-audit-plugin](https://github.com/gabeacosta/mcp-audit-plugin)** — MCP configuration-audit prototype and historical diagnostic work.
-- **[smart-ai-router](https://github.com/gabeacosta/smart-ai-router)** — explicitly incomplete cost-aware routing scaffold.
-
----
-
-## Proof standard
-
-I distinguish:
-
-- **implemented** — code exists;
-- **tested** — defined behavior has automated checks;
-- **verified** — evidence supports the expected property;
-- **accepted** — the designated verifier or gate has authorized the result;
-- **deployed** — the system is operating in its intended environment.
-
-Those words are not interchangeable.
-
-Public repositories intentionally exclude customer data, credentials, private infrastructure, and proprietary policy data. Where a claim has runnable proof, I link it. Where it does not, I label the boundary.
-
----
-
-## Current focus
-
-Forward-deployed AI systems and governed agent execution: taking real customer workloads from integration through production hardening, then feeding the resulting failure modes into stronger runtime and verification primitives.
-
-## Contact
-
-- GitHub: [github.com/gabeacosta](https://github.com/gabeacosta)
-- LinkedIn: [linkedin.com/in/juan-acosta-a47b7a3a0](https://www.linkedin.com/in/juan-acosta-a47b7a3a0/)
-- Site: [gentic.pro](https://gentic.pro)
-- Email: gabriel@gentic.pro
+I ran a car dealership's full P&L, managed retail teams, and kept FEMA disaster recovery records to federal standards. That's why I start with how the business runs, then pick the technology.
