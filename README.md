@@ -36,7 +36,7 @@ Leads contacted went from about 40 to 100+ a week, and first contact with hot le
 | [LeadFlow](https://github.com/gabeacosta/leadflow-python-automation) | Scores leads and catches a prompt injection that fools the AI model. Has a 57-second demo. | 45 |
 | [governed-mcp-spine](https://github.com/gabeacosta/governed-mcp-spine) | Limits where agents can write and keeps a tamper-evident audit log. | 48 |
 | [clue-runtime](https://github.com/gabeacosta/clue-runtime) | Health checks that tell the truth, built after one said "ok" for six days with its database down. | 12 |
-| [voxmaestro](https://github.com/gabeacosta/voxmaestro) | Controls voice agent conversations with explicit states and human handoff. Alpha. | |
+| [vozmaestro](https://github.com/gabeacosta/vozmaestro) | Controls voice agent conversations with explicit states and human handoff. Alpha. | |
 
 **Start here:**
 
