@@ -10,7 +10,7 @@
 ## What I'm building
 
 ### [Veynit](https://veynit.com)
-Controls what AI agents can do and proves what they actually did. I ran 12 agent setups through a crash and retry. All 12 repeated the action without Veynit. None did with it. *Private preview.*
+Controls what AI agents can do and proves what they actually did. I ran 12 agent setups through a crash and retry. All 12 repeated the action without Veynit. None did with it. [See the crash test](https://veynit.com). *Private preview.*
 
 ### [Ceinit](https://ceinit.io)
 An AI operator that tracks a business and recommends what to do next, but can't authorize its own actions. *Pre-launch.*
