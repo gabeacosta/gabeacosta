@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabeacosta/gabeacosta/master/assets/header-dark.svg">
-  <img alt="Gabe Acosta, Forward Deployed Engineer, Applied AI. In a crash test, one approved refund was paid twice without Veynit and once with it." src="https://raw.githubusercontent.com/gabeacosta/gabeacosta/master/assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/gabeacosta/gabeacosta/raw/master/assets/header-dark.svg">
+  <img alt="Gabe Acosta, Forward Deployed Engineer, Applied AI. In a crash test, one approved refund was paid twice without Veynit and once with it." src="https://github.com/gabeacosta/gabeacosta/raw/master/assets/header-light.svg" width="100%">
 </picture>
 
 **Las Vegas. English and Spanish. Open to Forward Deployed Engineer and Applied AI roles.**
